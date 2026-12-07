@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm AL MAHIN KHAN 👋
 
-<!--
-**MahinKhan1/MahinKhan1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student at United International University (UIU), Dhaka, Bangladesh.
 
-Here are some ideas to get you started:
+I'm building **ADDA** — a floor-based social platform for UIU students, with floor rooms, study materials, campus updates, and student tools, all in one place.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔗 Live: https://adda-uiu.vercel.app
+
+## What I'm working on
+- **ADDA** — Next.js + TypeScript + Supabase platform for UIU students (live, maintained daily)
+- Learning by building: real projects, shipped and used by real students
+
+## Tech I use
+TypeScript · JavaScript · Python · Next.js · React · Supabase · Vercel · Git
+
+## Currently
+- Maintaining and improving ADDA every day
+- Exploring full-stack web development and open source
+
+📍 Dhaka, Bangladesh
